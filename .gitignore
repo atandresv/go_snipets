@@ -1,0 +1,40 @@
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+
+# Dependency directories
+node_modules/
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Build and distribution
+dist/
+build/
+*.egg-info/
+
+# Environment files
+.env
+*.env
+
+# Misc
+*.bak
+*.tmp
+*.swp
+
